@@ -12,6 +12,8 @@
 
 # 🦹‍♂️ La Legión del Mal! - De nuevo desde el Local
 
+### Es un grupo para dominar y castigar con Git y Github
+
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
 
