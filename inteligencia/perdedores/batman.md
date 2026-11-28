@@ -24,7 +24,8 @@
 | No mata     | Limitación moral. Nos captura pero no elimina.           | ✅ Ventaja táctica                                                                    |
 | Gotham City | Su obsesión con Gotham lo ancla geográficamente          | ✅ Distracción en Gotham = Batman fuera de juego                                      |
 | Sus aliados | Robin y Batgirl son más vulnerables que él               | ❌ Lex prohíbe atacar a los sidekicks menores (no por moral, por relaciones públicas) |
-| El Joker    | Batman se obsesiona con el Joker. Puede cegar su juicio. | ✅ Joker como distracción confirmada en OBM-001                                       |
+| El Joker    | Batman se obsesiona con el Joker. Puede cegar su juicio. | ✅ Joker como distracción confirmada en OBM-001  
+CP X 2                                     |
 
 ## Patrones de comportamiento
 
