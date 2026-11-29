@@ -23,4 +23,7 @@ Spiderman es un superheroe Acceso
 - La miga casi novia
 - El amigo osbourn
 - EL profesor
-- El papa del amigo osborn
+- El papa del amigo osborngit push
+- La vecina
+- Jefe del periodico
+- Compañeros del trabajo
