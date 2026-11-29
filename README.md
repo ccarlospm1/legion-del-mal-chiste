@@ -10,7 +10,7 @@
 
 
 
-# 🦹‍♂️ La Legión del Mal! - De nuevo desde el Local
+# 🦹‍♂️ La Legión del Mal! - De nuevo desde el Local y usando Git y GitHub
 
 ### Es un grupo para dominar y castigar con Git y Github
 

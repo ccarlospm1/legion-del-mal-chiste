@@ -27,6 +27,10 @@
 | El Joker    | Batman se obsesiona con el Joker. Puede cegar su juicio. | ✅ Joker como distracción confirmada en OBM-001  
 CP X 2                                     |
 
+| El Joker    | Batman se obsesiona con el Joker. Puede cegar su juicio. | ✅ Joker como distracción confirmada en OBM-001                                       |
+CP
+
+
 ## Patrones de comportamiento
 
 - Opera exclusivamente de noche en Gotham (20:00 - 05:00)
