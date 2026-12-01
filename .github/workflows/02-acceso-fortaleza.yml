@@ -1,0 +1,19 @@
+name:  Acceso a la fortaleza prohibida
+
+on:  push
+
+jobs:
+    acceso-a-la-base:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: El agente llega a la fotaleza
+              run:  |
+                echo "El agente ${{ github.actor }} llega a la fortaleza prohibida."
+                echo "====================="
+                echo ""
+                echo "Busca los archivos de la legion del mal y reporta su contenido."
+                ls -la
+                echo ""
+                echo "X pero q paso? No hay nada"
+                echo "Branch: ${{ github.ref }}"
