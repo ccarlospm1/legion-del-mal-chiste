@@ -10,4 +10,18 @@ jobs:
             - name: Elagente se presenta
               run:  echo "Spy Lex Luthor lider de la legion del mal."
 
-            
+            - name: Reporte de identidad
+              run:  |
+                echo "Reporte de identidad"
+                echo "====================="
+                echo ""
+                echo "Nombre clave: ${{ github.actor }}"
+                echo ""
+                echo "Contexto de Github"
+                echo "Repo: ${{ github.repository }}"
+                echo "Operacion: ${{ github.sha }}"
+                echo "Operacion: ${{ github.sha }}"
+                echo "Metadata: ${{ toJSON(github) }}"
+                echo ""
+                echo "Repository: ${{ github.repository }}"
+                echo "Branch: ${{ github.ref }}"
