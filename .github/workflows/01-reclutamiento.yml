@@ -25,3 +25,21 @@ jobs:
                 echo ""
                 echo "Repository: ${{ github.repository }}"
                 echo "Branch: ${{ github.ref }}"
+
+            - name: Capacidades del agente
+              run:  |
+                echo "Capacidades detectadas"
+                echo "Sistemaoperativo: ${{ runner.os }}"
+                echo ""
+                echo "SO:"
+                uname -a
+                echo "Habilidades tecnicas"
+                node --version
+                git --version
+                python --version
+
+            - name: Reconocimiento del terreno
+              run:  |
+                echo "Reconocimiento del terreno"
+                ls /
+                
