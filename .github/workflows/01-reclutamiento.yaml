@@ -1,0 +1,13 @@
+name:   Reclutamiento de agente
+
+on:  push
+
+jobs:
+    reporte-de-reclutamiento:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Elagente se presenta
+              run:  echo "Spy Lex Luthor lider de la legion del mal."
+
+            
