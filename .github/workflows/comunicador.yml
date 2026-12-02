@@ -34,13 +34,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Instalar el transmisor
+        run: sudo apt-get install -y cowsay
+
       - name: Imprimir inputs
         run: |
-          echo "Inputs: "
+          echo "======================================: "
+          echo "         TRANSMISION INTERCEPTADA""
+          echo "======================================: "
           echo ""
-          echo "Villano: ${{ inputs.villano }}"
+          echo "DE: ${{ inputs.villano }}"
           echo ""
-          echo "Mensaje: ${{ inputs.mensaje }}"
-          echo ""
-          echo "Prioridad: ${{ inputs.prioridad }}"
-          echo "Nivel de prioridad: ${{ github.event.inputs.prioridad }}"
+          echo "Fecha:$(date -u + "%d-%m-%Y - %H:%M:%SZ UTC)" )"
+          echo "-------------MENSAJE----------------"
+          cowsay -f eyes "${{ inputs.mensaje }}"
+          echo "----- ${{ inputs.villano }}"
+          echo ".... "
