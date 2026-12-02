@@ -38,7 +38,10 @@ on:
           - dragon
           - tux
           - stegosaurus
-          - turkey             
+          - turkey   
+          - ghostbusters  
+          - fox       
+          - king 
 
 jobs:
   transmitir-mensaje:
