@@ -14,7 +14,20 @@ on:
           - Joker
           - Thanos
           - Darkseid
-          - Brainiac
+          - Brainiac       
+      mensaje:
+        description: 'Mensaje para el consejo de villanos'  
+        required: true
+        default: 'La mision fue un Exito!!!.'
+
+      prioridad:
+        description: 'Nivel de prioridad'
+        required: true
+        type: choice
+        options:
+          - Alta
+          - Media
+          - Baja
 
 jobs:
   transmitir-mensaje:
