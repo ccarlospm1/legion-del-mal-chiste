@@ -17,3 +17,22 @@ jobs:
                 echo ""
                 echo "X pero q paso? No hay nada"
                 echo "Branch: ${{ github.ref }}"
+
+            - name: 'Brainiac desbloquea la boveda de la fortaleza'
+              uses:  actions/checkout@v4
+
+            - name: 'Ahora si, vamos a ver los planes'
+              run:  |
+                echo "Ahora si, vamos a ver los planes de la legion del mal"
+                echo "====================="
+                echo ""
+                echo "Branch: ${{ github.ref }}"
+                ls -la
+                echo " OK, Funciona!!! "
+                echo ""
+                echo "Planes:"
+                ls planes/
+                echo "Villanos:"
+                ls villanos/
+                echo "inteligencia:"
+                ls inteligencia/
