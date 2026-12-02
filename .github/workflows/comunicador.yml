@@ -28,6 +28,7 @@ on:
           - Alta
           - Media
           - Baja
+      
 
 jobs:
   transmitir-mensaje:
@@ -40,12 +41,12 @@ jobs:
       - name: Imprimir inputs
         run: |
           echo "======================================: "
-          echo "         TRANSMISION INTERCEPTADA""
+          echo "         TRANSMISION INTERCEPTADA"
           echo "======================================: "
           echo ""
           echo "DE: ${{ inputs.villano }}"
           echo ""
-          echo "Fecha:$(date -u + "%d-%m-%Y - %H:%M:%SZ UTC)" )"
+          echo "Fecha:$(date -u + "%d-%m-%Y - %H:%M:%SZ UTC" )"
           echo "-------------MENSAJE----------------"
           cowsay -f eyes "${{ inputs.mensaje }}"
           echo "----- ${{ inputs.villano }}"
