@@ -19,7 +19,6 @@ on:
         description: 'Mensaje para el consejo de villanos'  
         required: true
         default: 'La mision fue un Exito!!!.'
-
       prioridad:
         description: 'Nivel de prioridad'
         required: true
@@ -28,7 +27,18 @@ on:
           - Alta
           - Media
           - Baja
-      
+      icono-mensaje:
+        description: 'visualizador encriptado'
+        required: true
+        type: choice
+        options:
+          - fire
+          - goat
+          - homer
+          - dragon
+          - tux
+          - stegosaurus
+          - turkey             
 
 jobs:
   transmitir-mensaje:
@@ -45,9 +55,13 @@ jobs:
           echo "======================================: "
           echo ""
           echo "DE: ${{ inputs.villano }}"
-          echo ""
+          echo "PRIORIDAD: ${{ inputs.prioridad }}"
           echo "Fecha:$(date -u + "%d-%m-%Y - %H:%M:%SZ UTC" )"
           echo "-------------MENSAJE----------------"
           cowsay -f eyes "${{ inputs.mensaje }}"
           echo "----- ${{ inputs.villano }}"
+          echo ".... "
+          echo "----------ENCRIPTANDO MENSAJE----"
+          echo "icono-mensaje: ${{ inputs.icono-mensaje }} "
+          cowsay -f "${{ inputs.icono-mensaje }}" "Mensaje encriptado: ${{ inputs.mensaje }}"
           echo ".... "
