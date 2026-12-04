@@ -27,3 +27,7 @@ Spiderman es un superheroe Acceso
 - La vecina
 - Jefe del periodico
 - Compañeros del trabajo
+
+## Estrategia recomendada
+ - Pensar en la chica
+ - Recordar a los tios
